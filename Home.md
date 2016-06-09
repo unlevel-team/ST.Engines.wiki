@@ -1,0 +1,36 @@
+# SomeThings Engines wiki!
+Open source IoT network and framework...
+
+
+## About ST Engines 
+The ST Engines is the part of the 'ST system' that defines the interactions with real world using specific devices like sensors or actuators.
+
+The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Network'.
+
+
+> [SomeThings Node](https://github.com/unlevel-team/ST.Node)
+> 
+> [SomeThings Server](https://github.com/unlevel-team/ST.Server)
+> 
+> [SomeThings Network](https://github.com/unlevel-team/ST.Network)
+
+
+## How to
+
+1. Only sometimes... update required NodeJS modules 
+ `npm update`
+
+ `npm update --production` for production environments... 
+
+
+
+
+### How to dev...
+
+1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
+
+
+## Logic diagrams
+
+[ST Engines class diagram](https://drive.google.com/open?id=0B1HZESdjmulKbVMxdmdLYnVJbmc)
+
