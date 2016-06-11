@@ -34,3 +34,8 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 [ST Engines class diagram](https://drive.google.com/open?id=0B1HZESdjmulKbVMxdmdLYnVJbmc)
 
+
+## References
+
+[Semantic Sensor Network Ontology](http://w3c.github.io/sdw/ssn/)
+
