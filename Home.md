@@ -37,5 +37,5 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 ## References
 
-[Semantic Sensor Network Ontology](http://w3c.github.io/sdw/ssn/)
+[Semantic Sensor Network Ontology (w3c.github.io)](http://w3c.github.io/sdw/ssn/)
 
