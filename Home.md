@@ -30,7 +30,10 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
 
 
-## Logic diagrams
+## Documents
+* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+### Logic diagrams
 
 * [ST Engines class diagram](https://drive.google.com/open?id=0B1HZESdjmulKbVMxdmdLYnVJbmc)
 
