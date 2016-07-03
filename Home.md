@@ -48,4 +48,8 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 * [Semantic Sensor Network Ontology (w3c.github.io)](http://w3c.github.io/sdw/ssn/)
 
+
+
+## Related projects
+
 * [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
