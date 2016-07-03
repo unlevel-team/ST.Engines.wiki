@@ -23,16 +23,18 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
  `npm update --production` for production environments... 
 
 
-
-
 ### How to dev...
 
 1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
 
 2. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
 
+
+
+
 ## Documents
 * [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
 
 ### Logic diagrams
 
@@ -40,7 +42,10 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 * [ST Engines System Hero class diagram](https://drive.google.com/open?id=0B1HZESdjmulKamFLU25SZHBPMjA)
 
+
+
 ## References
 
 * [Semantic Sensor Network Ontology (w3c.github.io)](http://w3c.github.io/sdw/ssn/)
 
+* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
