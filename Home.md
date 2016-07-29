@@ -17,10 +17,11 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 ## How to
 
-1. Only sometimes... update required NodeJS modules 
- `npm update`
+1. Install required NodeJS modules 
+ `npm install`
 
- `npm update --production` for production environments... 
+2. Only sometimes... update required NodeJS modules 
+ `npm update`
 
 
 ### How to dev...
