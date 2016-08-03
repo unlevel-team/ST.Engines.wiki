@@ -49,6 +49,11 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 * [Semantic Sensor Network Ontology (w3c.github.io)](http://w3c.github.io/sdw/ssn/)
 
+* [IOTDB: The Internet of Things Database](https://iotdb.org/)
+
+* [SensorML is an approved Open Geospatial Consortium standard](https://en.wikipedia.org/wiki/SensorML)
+
+* [Sensor Markup Language (SenML)](https://tools.ietf.org/html/draft-jennings-core-senml-06)
 
 
 ## Related projects
