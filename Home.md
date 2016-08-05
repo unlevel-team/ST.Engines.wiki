@@ -44,6 +44,13 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 * [ST Engines System Hero class diagram](https://drive.google.com/open?id=0B1HZESdjmulKamFLU25SZHBPMjA)
 
 
+### COM messages 
+Definition of protocol messages.
+
+* [Sensor Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKWlZKVF8xb21CSms)
+
+* [Actuator Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
+
 
 ## References
 
