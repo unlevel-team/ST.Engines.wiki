@@ -41,15 +41,15 @@ The 'ST Engines' are used by 'ST Nodes' and  managed by 'ST Server' using 'ST.Ne
 
 * [ST Engines class diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Engines/ST_Engines_ClassDiagram.PNG)
 
-* [ST Engines System Hero class diagram](https://drive.google.com/open?id=0B1HZESdjmulKamFLU25SZHBPMjA)
+* [ST Engines System Hero class diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Engines/ngnSYS_Hero_ClassDiagram.PNG)
 
 
 ### COM messages 
 Definition of protocol messages.
 
-* [Sensor Control sequence diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Engines/ngnSYS_Hero_ClassDiagram.PNG)
+* [Sensor Control sequence diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Engines/Sensor_Control_SeqDiagram.PNG)
 
-* [Actuator Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKb2FoZ0lrZ2dzVXM)
+* [Actuator Control sequence diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Engines/Actuator_control_SeqDiagram.PNG)
 
 
 ## References
